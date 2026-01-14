@@ -24,4 +24,4 @@ if __name__ == "__main__":
     print(f"--------------------------------------------------")
     
     # Run as web app, hosted on all interfaces
-    ft.app(target=main, view=ft.WEB_BROWSER, port=port, host="0.0.0.0")
+    ft.app(target=main, view=ft.AppView.WEB_BROWSER, port=port, host="0.0.0.0")
